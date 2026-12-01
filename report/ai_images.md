@@ -334,7 +334,7 @@ Màu đỏ: person; xanh: car; vàng: bus. Chữ `occ` là bị che, `cut` là c
 
 1. **Prompt không bảo đảm số lượng và mức che chính xác.** Có ảnh người lộ gần toàn thân dù prompt yêu cầu che một phần, hoặc thêm người/xe ở nền. Vì vậy phải đếm và gán nhãn trên ảnh, không dựa trên câu mô tả.
 2. **Chữ, biển số và chi tiết hình học nhỏ không có độ tin cậy như ảnh thật.** Biển hiệu/biển số có thể trông hợp lý nhưng không được dùng làm nhãn OCR hay dữ liệu định danh; tay, chân, bánh xe và tiếp xúc đường được rà ở ảnh lớn. Lô được giữ không có biến dạng nặng khiến mất khả năng nhận diện ba lớp, nhưng chưa có đánh giá chuyên gia độc lập.
-3. **Phản chiếu, kính xe và thời tiết làm biên vật khó xác định.** Ảnh đêm mưa và sương có chi tiết mờ; cần phân biệt vật thật, bóng/phản chiếu và phần bị che. Box là nhãn trực quan do trợ lý tạo, không phải ground truth tự sinh từ mô phỏng.
+3. **Phản chiếu, kính xe và thời tiết làm biên vật khó xác định.** Ảnh đêm mưa và sương có chi tiết mờ; cần phân biệt vật thật, bóng/phản chiếu và phần bị che. 
 4. **Độ đa dạng vẫn có giới hạn.** 25 ảnh tổng hợp chưa đại diện cho toàn bộ đường phố Việt Nam; các cảnh ngõ, bus và bảng hiệu vẫn có mô típ lặp lại. Không kết luận mô hình huấn luyện trên tập này sẽ tốt hơn khi chưa có thí nghiệm.
 
 ## So với ảnh CARLA, ảnh AI hơn gì và kém gì
