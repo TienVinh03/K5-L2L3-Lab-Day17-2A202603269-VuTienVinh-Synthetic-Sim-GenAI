@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "frozen_on": "2026-12-01",
+  "annotation_origin": "Codex visual annotation; no user or mentor sign-off claimed",
+  "images": [
+    {
+      "filename": "g1_01.png",
+      "group": "G1",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f7ca5fa54bf418f960bf0cfaf2dd0e6308fa216e8f4df4bbff4d8ae59b779d72",
+      "bytes": 2854639,
+      "boxes": 3
+    },
+    {
+      "filename": "g1_02.png",
+      "group": "G1",
+      "width": 1672,
+      "height": 941,
+      "sha256": "4a82181e25715eec2cf722cfa726b6b10299d9ebe8bfda49743b2074a81fd94c",
+      "bytes": 2919399,
+      "boxes": 3
+    },
+    {
+      "filename": "g1_03.png",
+      "group": "G1",
+      "width": 1672,
+      "height": 941,
+      "sha256": "bae65065f1bfd1b514358dcbc743642d736b4f602079c27fee9e17423a62047e",
+      "bytes": 2930485,
+      "boxes": 3
+    },
+    {
+      "filename": "g1_04.png",
+      "group": "G1",
+      "width": 1672,
+      "height": 941,
+      "sha256": "a7f8a160bb73e46cdfe12c9905e7b26016879fe8a00f4cf8f323823201ded0c9",
+      "bytes": 2938534,
+      "boxes": 3
+    },
+    {
+      "filename": "g1_05.png",
+      "group": "G1",
+      "width": 1672,
+      "height": 941,
+      "sha256": "63a4cd493d3270d778416946bc2767bdce21e5fc13e0f4d02b2c72348471b792",
+      "bytes": 3178934,
+      "boxes": 3
+    },
+    {
+      "filename": "g2_01.png",
+      "group": "G2",
+      "width": 1672,
+      "height": 941,
+      "sha256": "2d66ac545914ac0896aa1723bcd275a673c6278b9709dc7e754913e822d03e5f",
+      "bytes": 2978303,
+      "boxes": 4
+    },
+    {
+      "filename": "g2_02.png",
+      "group": "G2",
+      "width": 1672,
+      "height": 941,
+      "sha256": "910ad39c7771bed95c79070493166fafac526e75f6421fc0a3bf8920cc574997",
+      "bytes": 2811687,
+      "boxes": 3
+    },
+    {
+      "filename": "g2_03.png",
+      "group": "G2",
+      "width": 1672,
+      "height": 941,
+      "sha256": "349194f6539c47621e3b03ffa277023d60fff1abe3601a31ae953e80559de8fe",
+      "bytes": 2995139,
+      "boxes": 4
+    },
+    {
+      "filename": "g2_04.png",
+      "group": "G2",
+      "width": 1672,
+      "height": 941,
+      "sha256": "630c01535da833d518bcd11602223b8ba950504b408cf057f6e7f71912f1ce90",
+      "bytes": 2478669,
+      "boxes": 3
+    },
+    {
+      "filename": "g2_05.png",
+      "group": "G2",
+      "width": 1672,
+      "height": 941,
+      "sha256": "b3376b5df5509c1dab354e62dc393fd2bfbc9e88d8e4a4e35d6359a98b566ede",
+      "bytes": 2977066,
+      "boxes": 3
+    },
+    {
+      "filename": "g3_01.png",
+      "group": "G3",
+      "width": 1672,
+      "height": 941,
+      "sha256": "157d003f802e2d2a627bdba52db64b10ef573b196c4f76173b9f7fc42449a1a9",
+      "bytes": 3059156,
+      "boxes": 4
+    },
+    {
+      "filename": "g3_02.png",
+      "group": "G3",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f03308fab8a045c70e6d2aaa58499ed79bc4bb39cf62e9855e675fcc29755a74",
+      "bytes": 2826093,
+      "boxes": 4
+    },
+    {
+      "filename": "g3_03.png",
+      "group": "G3",
+      "width": 1672,
+      "height": 941,
+      "sha256": "47648a9400e1c3656938ebfb420f8eecd3f72182d47e6b904937cf956d61d2f3",
+      "bytes": 2993947,
+      "boxes": 5
+    },
+    {
+      "filename": "g3_04.png",
+      "group": "G3",
+      "width": 1672,
+      "height": 941,
+      "sha256": "e00bb81a3cedd908c050eb2a23f18ef23b0a63f0d40e169bca555b4bc6cfb2c5",
+      "bytes": 3214900,
+      "boxes": 6
+    },
+    {
+      "filename": "g3_05.png",
+      "group": "G3",
+      "width": 1672,
+      "height": 941,
+      "sha256": "4b06ed5d604f605acd0cbd4eb4ffa332409ca12af6f6032755c3d414c39b4d41",
+      "bytes": 2891865,
+      "boxes": 5
+    },
+    {
+      "filename": "g4_01.png",
+      "group": "G4",
+      "width": 1672,
+      "height": 941,
+      "sha256": "36804e66dcb07be6d2d9a064f24edc91ca2b47f0a4fa286063d8ad3edefc7cea",
+      "bytes": 2277512,
+      "boxes": 3
+    },
+    {
+      "filename": "g4_02.png",
+      "group": "G4",
+      "width": 1672,
+      "height": 941,
+      "sha256": "0675769c1756c1a9aef30d756d277b97ba34e5d09a299d6fdd534dd1a7d00695",
+      "bytes": 2438594,
+      "boxes": 3
+    },
+    {
+      "filename": "g4_03.png",
+      "group": "G4",
+      "width": 1672,
+      "height": 941,
+      "sha256": "8b7ffef788fc8b4f3ac570e0ec97577fb4d739871a13350fbd087d3df5a0c612",
+      "bytes": 2428075,
+      "boxes": 3
+    },
+    {
+      "filename": "g4_04.png",
+      "group": "G4",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d95386613ea0e6d8cefd6a2e9795c21a7cd07f00b503b15ea9d9e30dcf6cd8e7",
+      "bytes": 2274825,
+      "boxes": 3
+    },
+    {
+      "filename": "g4_05.png",
+      "group": "G4",
+      "width": 1672,
+      "height": 941,
+      "sha256": "108bbdd6adbd56661d5d72ff85951811f2f5f4c1fa2d415dbd3674e84b27a902",
+      "bytes": 2992023,
+      "boxes": 4
+    },
+    {
+      "filename": "g5_01.png",
+      "group": "G5",
+      "width": 1672,
+      "height": 941,
+      "sha256": "693658f0d25172412c35406a316d20da1abd13f1a48624f942ea5ae1e87ca657",
+      "bytes": 2879258,
+      "boxes": 10
+    },
+    {
+      "filename": "g5_02.png",
+      "group": "G5",
+      "width": 1672,
+      "height": 941,
+      "sha256": "31057e4b9935c287d946e4c824d563de6ad47b8a54c5f744b0ebd95b45cf8c38",
+      "bytes": 2903262,
+      "boxes": 9
+    },
+    {
+      "filename": "g5_03.png",
+      "group": "G5",
+      "width": 1672,
+      "height": 941,
+      "sha256": "9830b49e40988c06d1044c828a91d5b32f6acf54ba57e1eedd7a8966c83a4164",
+      "bytes": 2806224,
+      "boxes": 11
+    },
+    {
+      "filename": "g5_04.png",
+      "group": "G5",
+      "width": 1672,
+      "height": 941,
+      "sha256": "06479231d585e8e7ee23da564d678438d178a6952a46b3904cdda300ab2f8244",
+      "bytes": 2487157,
+      "boxes": 9
+    },
+    {
+      "filename": "g5_05.png",
+      "group": "G5",
+      "width": 1672,
+      "height": 941,
+      "sha256": "6c88ae91404b59a52a4f6966dda94c254a7a6a4db4a6df69099ce1b137c44ea9",
+      "bytes": 3104353,
+      "boxes": 10
+    }
+  ]
+}
